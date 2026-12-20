@@ -1,7 +1,7 @@
 import os
 import pathlib
 
-MESSAGE = "URGENT: the mailman came again. I barked. He left. You are welcome. Also the couch cushion exploded on its own."
+MESSAGE = "Update: mailman defeated, couch cushion exploded by itself, and I ate your shoe as a precaution. Send treats."
 
 
 def main():
